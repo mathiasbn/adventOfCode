@@ -102,6 +102,7 @@ class Grid(rows: List<String>) {
         }
     }
 
+    fun row(num:Int) = rows[num].mapIndexed { index, value -> GridPoint(Point(index, num), value) }
     fun valueOf(point: Point): String? = rows.getOrNull(point.y)?.getOrNull(point.x)
     operator fun get(point: Point) = if (contains(point)) GridPoint(point, rows[point.y][point.x]) else null
     operator fun set(point: Point, value: String) {
