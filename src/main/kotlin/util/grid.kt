@@ -89,6 +89,7 @@ enum class Direction {
 
 }
 
+fun Sequence<List<GridPoint>>.toGrid() = Grid(this.map { it.map { it.value }.joinToString { "" } }.toList())
 data class GridPoint(val point: Point, val value: String)
 class Grid(rows: List<String>) {
     val rows = rows.map { row -> row.map { it.toString() }.toMutableList() }.toMutableList()

@@ -1,22 +1,170 @@
 package _2026.day3
 
-import _2026.day2.solvePart1
-import _2026.day2.solvePart2
 import io.kotest.core.spec.style.FunSpec
 import io.kotest.matchers.shouldBe
 import util.trimSplitRemoveEmptyLines
 
-class Day1 : FunSpec({
-    test("partOneExample") {
+class Day3 : FunSpec({
+    test("partOneExample1") {
         solvePart1(
-            """""".trimSplitRemoveEmptyLines()
-        ) shouldBe 3
+            """
+                #...#
+                .....
+                .....
+                .....
+                #...#
+            """.trimIndent().trimSplitRemoveEmptyLines()
+        ) shouldBe 1
+        solvePart1(
+            """
+                .#..#
+                .....
+                .....
+                .#..#
+                .....
+            """.trimIndent().trimSplitRemoveEmptyLines()
+        ) shouldBe 1
+        solvePart1(
+            """
+                .....
+                .....
+                .##..
+                .##..
+                .....
+            """.trimIndent().trimSplitRemoveEmptyLines()
+        ) shouldBe 1
+        solvePart1(
+            """
+                #.###
+                .##.#
+                ##.##
+                .#.#.
+                .##.#
+            """.trimIndent().trimSplitRemoveEmptyLines()
+        ) shouldBe 1
+    }
+
+    test("partOneExample2") {
+        solvePart1(
+            """
+                #..#
+                .##.
+                .##.
+                #..#
+            """.trimIndent().trimSplitRemoveEmptyLines()
+        ) shouldBe 2
+         solvePart1(
+            """
+                #...#
+                .....
+                ..#.#
+                .....
+                #.#.#
+            """.trimIndent().trimSplitRemoveEmptyLines()
+        ) shouldBe 2
+         solvePart1(
+            """
+                #...#..
+                .......
+                ..#...#
+                .......
+                #...#..
+                .......
+                ..#...#
+            """.trimIndent().trimSplitRemoveEmptyLines()
+        ) shouldBe 2
+         solvePart1(
+            """
+                .##..
+                .##.#
+                .....
+                #.##.
+                ..##.
+            """.trimIndent().trimSplitRemoveEmptyLines()
+        ) shouldBe 2
     }
 
     test("PartTwoExample") {
         solvePart2(
-            """""".trimSplitRemoveEmptyLines()
+            """
+                #...#
+                .....
+                .....
+                .....
+                #...#
+            """.trimIndent().trimSplitRemoveEmptyLines()
+        ) shouldBe 1
+        solvePart2(
+            """
+                .#...
+                ....#
+                .....
+                #....
+                ...#.
+            """.trimIndent().trimSplitRemoveEmptyLines()
+        ) shouldBe 1
+        solvePart2(
+            """
+                ..#..
+                .....
+                #...#
+                .....
+                ..#..
+            """.trimIndent().trimSplitRemoveEmptyLines()
+        ) shouldBe 1
+        solvePart2(
+            """
+                ....#..
+                .......
+                #......
+                .......
+                ......#
+                .......
+                ..#....
+            """.trimIndent().trimSplitRemoveEmptyLines()
+        ) shouldBe 1
+        solvePart2(
+            """
+                #..#..#
+                .......
+                .......
+                #..#..#
+                .......
+                .......
+                #..#..#
+            """.trimIndent().trimSplitRemoveEmptyLines()
         ) shouldBe 6
+        solvePart2(
+            """
+                ..#....
+                ....#..
+                .#....#
+                ...#...
+                #....#.
+                ..#....
+                ....#..
+            """.trimIndent().trimSplitRemoveEmptyLines()
+        ) shouldBe 6
+        solvePart2(
+            """
+                #.###
+                .##.#
+                ##.##
+                .#.#.
+                .##.#
+            """.trimIndent().trimSplitRemoveEmptyLines()
+        ) shouldBe 5
+        solvePart2(
+            """
+                #######
+                #######
+                #######
+                #######
+                #######
+                #######
+                #######
+            """.trimIndent().trimSplitRemoveEmptyLines()
+        ) shouldBe 196
     }
 
 })
